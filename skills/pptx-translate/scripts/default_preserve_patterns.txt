@@ -1,0 +1,9 @@
+# One regex pattern per line.
+# Empty lines and lines starting with # are ignored.
+
+^\s*$
+^[\d\s\W_]+$
+^(?:HCL|HCLSoftware)\b
+^(?:Gartner|Forbes|New Relic|Prime)\b
+^(?:ROI|AIOps|GenAI|ServiceDesk|Open Telemetry|MELT)\b
+^(?:PCI DSS|NIST CSF|HIPAA|FISMA|CISA KEV|DORA|NIS ?2|RBI|BFSI)\b

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPTX Translate"
+  short_description: "Translate PPTX while preserving formatting safely"
+  default_prompt: "Use $pptx-translate to translate an English PowerPoint into Slovak while preserving formatting, tables, and slide notes."
