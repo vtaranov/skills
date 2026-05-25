@@ -1,0 +1,17 @@
+# Format: alias=CODE
+# One entry per line. Empty lines and lines starting with # are ignored.
+
+russian=RU
+русский=RU
+german=DE
+deutsch=DE
+french=FR
+spanish=ES
+italian=IT
+portuguese=PT
+slovak=SK
+slovakian=SK
+polish=PL
+ukrainian=UA
+japanese=JA
+chinese=ZH
